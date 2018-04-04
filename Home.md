@@ -1,1 +1,1 @@
-[[images/mainLogo.png]]
+[[static/images/mainLogo.png]]
