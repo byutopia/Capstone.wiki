@@ -1,4 +1,3 @@
-# Utopia Smart City Console
 <p align="center">
    <img src="https://github.com/byutopia/Capstone/blob/drofdarb/app/static/images/fiberlogowhite.jpg?raw=true" width="200">
 </p>
