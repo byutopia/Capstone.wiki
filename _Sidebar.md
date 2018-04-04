@@ -8,3 +8,5 @@
 <br>
 [Role-based Access](https://github.com/byutopia/Capstone/wiki/Role-based-Access)
 <br>
+[FAQ](https://github.com/byutopia/Capstone/wiki/FAQ)
+<br>
