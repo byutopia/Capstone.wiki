@@ -1,6 +1,3 @@
-Getting Started
--------------------
-
 ### Prerequisites
 
 You're going to need:
