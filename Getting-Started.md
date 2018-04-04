@@ -1,9 +1,3 @@
-<p align="center">
-   <img src="https://github.com/byutopia/Capstone/blob/drofdarb/app/static/images/fiberlogowhite.jpg?raw=true" width="200">
-</p>
-
-<p align="center"> Utopia Smart City Console is a Flask-operated app that interfaces with smart IoT devices to provide a proof of concept of a smart-city in action. </p>
-
 Getting Started
 -------------------
 
