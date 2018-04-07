@@ -83,3 +83,6 @@ Here is an excerpt of the console's login route:
             return "I'm broken you hurt me :(\n %s" % sys.exc_info()[1]
         return render_template('login.html')
 ```
+## References
+
+[Flask Sessions](http://flask.pocoo.org/docs/0.12/quickstart/#sessions)
