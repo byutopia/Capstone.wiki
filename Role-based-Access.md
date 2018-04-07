@@ -10,6 +10,39 @@ To accomplish this task, Smart City Console has made use of Flask session variab
 In the database, users are assigned a username and password, along with a role corresponding to their department. When a user logs in and the database is queried, a session is created for the user to establish them as logged in. After this first session is created, a second session is created based on their credentials that grants that user permissions on the site based on their assigned role in the database. 
 
 ## Examples
+Here's a basic example provided by Flask:
+```python
+from flask import Flask, session, redirect, url_for, escape, request
+
+app = Flask(__name__)
+
+@app.route('/')
+def index():
+    if 'username' in session:
+        return 'Logged in as %s' % escape(session['username'])
+    return 'You are not logged in'
+
+@app.route('/login', methods=['GET', 'POST'])
+def login():
+    if request.method == 'POST':
+        session['username'] = request.form['username']
+        return redirect(url_for('index'))
+    return '''
+        <form method="post">
+            <p><input type=text name=username>
+            <p><input type=submit value=Login>
+        </form>
+    '''
+
+@app.route('/logout')
+def logout():
+    # remove the username from the session if it's there
+    session.pop('username', None)
+    return redirect(url_for('index'))
+
+# set the secret key.  keep this really secret:
+app.secret_key = 'A0Zr98j/3yX R~XHH!jmN]LWX/,?RT
+```
 Here is an excerpt of the console's login route:
 ```python
 @app.route('/login', methods=['GET', 'POST'])
