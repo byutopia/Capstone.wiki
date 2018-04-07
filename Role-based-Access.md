@@ -91,7 +91,7 @@ Once those sessions are established, html elements can be locked or hidden based
 			{% endif %}
 			{%if 'username' in session%}
 			<li><a href="logout"><i class="fa fa-sign-out fa-fw"></i> Logout</a></li>
-{% endif %}
+                        {% endif %}
 ```
 ## References
 
