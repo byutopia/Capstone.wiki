@@ -83,6 +83,16 @@ Here is an excerpt of the console's login route:
             return "I'm broken you hurt me :(\n %s" % sys.exc_info()[1]
         return render_template('login.html')
 ```
+Once those sessions are established, html elements can be locked or hidden based on session:
+```html
+<ul class="dropdown-menu dropdown-user">
+			{%if 'username' not in session%}
+			<li><a href="login"><i class="fa fa-sign-in fa-fw"></i> Login</a></li>
+			{% endif %}
+			{%if 'username' in session%}
+			<li><a href="logout"><i class="fa fa-sign-out fa-fw"></i> Logout</a></li>
+{% endif %}
+```
 ## References
 
 [Flask Sessions](http://flask.pocoo.org/docs/0.12/quickstart/#sessions)
