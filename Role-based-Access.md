@@ -10,7 +10,7 @@ To accomplish this task, Smart City Console has made use of Flask session variab
 In the database, users are assigned a username and password, along with a role corresponding to their department. When a user logs in and the database is queried, a session is created for the user to establish them as logged in. After this first session is created, a second session is created based on their credentials that grants that user permissions on the site based on their assigned role in the database. 
 
 ## Examples
-Here's a basic example provided by Flask:
+Here's a basic example of login with sessions provided by Flask:
 ```python
 from flask import Flask, session, redirect, url_for, escape, request
 
