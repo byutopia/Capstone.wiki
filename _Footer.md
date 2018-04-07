@@ -1,3 +1,1 @@
-## References
-
-[Flask Sessions](http://flask.pocoo.org/docs/0.12/quickstart/#sessions)
+All of Smart City Console, along with it's contents is the property UTOPIA Fiber.
