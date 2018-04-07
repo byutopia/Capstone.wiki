@@ -7,5 +7,46 @@ To accomplish this task, Smart City Console has made use of Flask session variab
 >There is also a second object called session which allows you to store information specific to a user from one request to the next. This is implemented on top of cookies for you and signs the cookies cryptographically. What this means is that the user could look at the contents of your cookie but not modify it, unless they know the secret key used for signing.
 
 ## Implementation
+In the database, users are assigned a username and password, along with a role corresponding to their department. When a user logs in and the database is queried, a session is created for the user to establish them as logged in. After this first session is created, a second session is created based on their credentials that grants that user permissions on the site based on their assigned role in the database. 
 
 ## Examples
+Here is an excerpt of the console's login route:
+```python
+@app.route('/login', methods=['GET', 'POST'])
+    def login():
+        if 'username' in session:
+            return redirect(url_for('index'))
+            print 'No error'
+        try:
+            # Look for a form to grab a username from (this form is in the login.html file).
+            # Grab the username and password and check it against the database. 
+            # For the password, checked the hashed data in the database against the plaintext entered. 
+            # Take the information and also create a new session that assigns permissions to the user. 
+            if request.method == 'POST':
+                username_form = request.form['username']
+                password_form = request.form['password']
+                check = DB.loginCheck(username_form, password_form)
+                if check['status'] == 0:
+                    session['username'] = username_form
+                    # session variable for Display name
+                    session['firstname'] = check['data']['firstname']
+                    # session variable for role based access
+                    session['roles'] = check['data']['roles']
+                    # redirect to main page
+                    return redirect(url_for('index'))
+                # throws errors if not all fields in login are filled out
+                elif check['status'] == 1:
+                    flash(u'Missing Credentials', 'error')
+                # throws error if invalid credentials for login
+                elif check['status'] == 2:
+                    flash(u'Invalid Credentials', 'error')
+                elif check['status'] == -1:
+                    flash(check['message'], 'error')
+                else:
+                    flash(u'Server error', 'error')
+                
+        except:
+            import sys
+            return "I'm broken you hurt me :(\n %s" % sys.exc_info()[1]
+        return render_template('login.html')
+```
