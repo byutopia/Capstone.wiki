@@ -1,1 +1,1 @@
-All of Smart City Console, along with it's contents is the property UTOPIA Fiber.
+All of Smart City Console, along with its contents are the property UTOPIA Fiber.
