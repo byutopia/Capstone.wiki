@@ -5,9 +5,9 @@
 ### Initial Setup
 #### Setup the Device
 Plug in the RainMachine device and wait a minute to load. It will ask you to set up an account. Enter an email and password you will remember. Next it will send a confirmation email in order to allow for remote access, this will be useful if you want to use the RainMachine app.
-#### Setting up Zones
-Depending on the device, there are 12-16 zones for each RainMachine. Each zone is connected to a sprinkler that you can customize. You do this by selecting the wrench icon, then clicking zones. It is recommended to name the zone based on the location of the sprinkler, for example: Front Lawn, Park, or East Lawn. Also set a time for the Zone to run, this is set in military time so be aware of that. From there you can customize how much water the zone will get by selecting the soil type, slope, and sun exporsure that the zone has.
-#### Setting up Programs
+#### Setup Zones
+Depending on the device, there are 12-16 zones for each RainMachine. Each zone is connected to a sprinkler that you can customize. You do this by selecting the wrench icon, then clicking zones. It is recommended to name the zone based on the location of the sprinkler, for example: Front Lawn, Park, or East Lawn. Also set a time for the Zone to run, this is set in military time so be aware of that. From there you can customize how much water the zone will get by selecting the soil type, slope, and sun exposure that the zone has.
+#### Setup Programs
 RainMachine also allows for Programs, which are multiple zones set to run at a time. This is done by adding zones to programs. Go to Programs, click Add and name the Program. From here you customize it for the frequency the program should run, i.e. daily, even days, odd days, etc. Then choose a start time. Then go to the zones that need to be in this program and select the name of the program you want.
 
 ### Linking Up With The App
