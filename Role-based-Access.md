@@ -93,6 +93,21 @@ Once those sessions are established, html elements can be locked or hidden based
 <li><a href="logout"><i class="fa fa-sign-out fa-fw"></i> Logout</a></li>
 {% endif %}
 ```
+A user can have both read and write access to a device page, if the user does not have write access to a device, clicking is disabled from the page.
+```html
+<div id="permissions">
+...
+</div>
+```
+```javascript
+{% if '"rainmachine":"write"' not in session['roles'] %}
+window.onload=function(){
+document.getElementById('permissions').addEventListener("click", handlder, true);
+function handler(e){
+e.stopPropagation();
+e.preventDefault();
+}
+}
 ## References
 
 [Flask Sessions](http://flask.pocoo.org/docs/0.12/quickstart/#sessions)
