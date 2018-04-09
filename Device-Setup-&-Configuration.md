@@ -5,8 +5,10 @@
 ### Initial Setup
 
 ### Linking Up With The App
+Search for RainMachine through the appropriate device app store and download. Once downloaded, open the app and click the menu on the left hand side of the screen. There you will see three options, click Remove Access. Here is where you will add the account that you used set up the RainMachine device. This will link the device with the app. In the side menu, you will also see View all devices. This is where it will list all devices associated with the account that you added. 
 
 ### Displaying Statistics
+On the RainMachine Device
 
 ### Troubleshooting
 
