@@ -102,11 +102,11 @@ A user can have both read and write access to a device page, if the user does no
 ```javascript
 {% if '"rainmachine":"write"' not in session['roles'] %}
 window.onload=function(){
-document.getElementById('permissions').addEventListener("click", handlder, true);
-function handler(e){
-e.stopPropagation();
-e.preventDefault();
-}
+   document.getElementById('permissions').addEventListener("click", handlder, true);
+   function handler(e){
+      e.stopPropagation();
+      e.preventDefault();
+   }
 }
 ```
 ## References
