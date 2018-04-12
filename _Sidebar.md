@@ -1,12 +1,9 @@
-[Home](https://github.com/byutopia/Capstone/wiki)
-<br>
-[Getting Started](https://github.com/byutopia/Capstone/wiki/Getting-Started)
-<br>
-[Server & Database Setup](https://github.com/byutopia/Capstone/wiki/Server-&-Database-Setup)
-<br>
-[Device Setup & Configuration](https://github.com/byutopia/Capstone/wiki/Device-Setup-&-Configuration)
-<br>
-[Role-based Access](https://github.com/byutopia/Capstone/wiki/Role-based-Access)
-<br>
-[FAQ](https://github.com/byutopia/Capstone/wiki/FAQ)
-<br>
+* [Home](https://github.com/byutopia/Capstone/wiki)
+* [Getting Started](https://github.com/byutopia/Capstone/wiki/Getting-Started)
+* [Server & Database Setup](https://github.com/byutopia/Capstone/wiki/Server-&-Database-Setup)
+* [Device Setup & Configuration](https://github.com/byutopia/Capstone/wiki/Device-Setup-&-Configuration)
+  * [Rainmachine](https://github.com/byutopia/Capstone/wiki/Rainmachine/Device-Setup-&-Configuration%3A-Rainmachine)
+  * [Purpleair](https://github.com/byutopia/Capstone/wiki/Rainmachine/Device-Setup-&-Configuration%3A-Purpleair)
+  * [Wago](https://github.com/byutopia/Capstone/wiki/Rainmachine/Device-Setup-&-Configuration%3A-Wago)
+* [Role-based Access](https://github.com/byutopia/Capstone/wiki/Role-based-Access)
+* [FAQ](https://github.com/byutopia/Capstone/wiki/FAQ)
