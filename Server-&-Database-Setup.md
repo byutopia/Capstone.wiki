@@ -18,6 +18,7 @@ Currently, none of the database creation will need to be done manually. A [scrip
 Currently the database has an architecture that looks like so:
 <br>
 <img src="https://drive.google.com/uc?id=1vsTzF4byfE-cYfDbwUm-RqF7mMzQS-FZ">
+Currently passwords are stored in an MD5 hash and users are also assigned a department along with a role as to ensure that [role-based access](https://github.com/byutopia/Capstone/wiki/Role-based-Access) is implemented. 
 ### Linking The Database
 Currently credentials for the database are managed in app/includes/config.py like so:
 
