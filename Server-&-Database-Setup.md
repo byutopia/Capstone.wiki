@@ -15,5 +15,19 @@ sudo pip install -r requirements.txt
 ```
 Currently, none of the database creation will need to be done manually. A [script](https://github.com/byutopia/Capstone/blob/master/database.py) has been provided in the repository to construct a basic version of the database. 
 ### Managing Users & Passwords
-
+Currently the database has an architecture that looks like so:
+![](https://drive.google.com/drive/u/0/folders/0B94oyaHpCyUjQ21KOFFZMWxieTA)
 ### Linking The Database
+Currently credentials for the database are managed in app/includes/config.py like so:
+
+```python
+mysql = {
+    'host': 'localhost',
+    'user': 'smartcity',
+    'passwd': 'manydevices',
+    'db': 'SmartCity'
+}
+```
+There are also two other scripts that handle the passing of the hashed passwords in the database, as well as the functionality of the database cursors. They can be found here:
+[Hashing](https://github.com/byutopia/Capstone/blob/master/app/includes/db.py)
+[Cursor](https://github.com/byutopia/Capstone/blob/master/app/includes/Mysql.py)
