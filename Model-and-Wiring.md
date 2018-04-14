@@ -6,6 +6,7 @@ The model city is built on a platform constructed out of 3/4" MDF, and painted w
 ### Model City Components
 The model city is made of components designed for HO-scale model train sets (buildings, trees, people), several blue 5mm LEDs, and street lights from Woodland Scenic's Just Plug model lighting system. All of these components can be purchased online or from a hobby store, and were not customized in any significant way for our purposes, so they can be easily replaced if need be. 
 
+## Wiring
 ### PurpleAir
 The only wiring PurpleAir requires is power, which is run under the box. PurpleAir only supports network connection over wifi, so no ethernet is required. 
 
