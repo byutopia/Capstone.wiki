@@ -16,7 +16,8 @@ sudo pip install -r requirements.txt
 Currently, none of the database creation will need to be done manually. A [script](https://github.com/byutopia/Capstone/blob/master/database.py) has been provided in the repository to construct a basic version of the database. 
 ### Managing Users & Passwords
 Currently the database has an architecture that looks like so:
-![Database Architecture](https://drive.google.com/file/d/1vsTzF4byfE-cYfDbwUm-RqF7mMzQS-FZ/view?usp=sharing)
+<br>
+[Database Architecture](https://drive.google.com/uc?id=1vsTzF4byfE-cYfDbwUm-RqF7mMzQS-FZ)
 ### Linking The Database
 Currently credentials for the database are managed in app/includes/config.py like so:
 
