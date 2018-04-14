@@ -31,5 +31,7 @@ mysql = {
 }
 ```
 There are also two other scripts that handle the passing of the hashed passwords in the database, as well as the functionality of the database cursors. They can be found here:
+<br>
 [Hashing](https://github.com/byutopia/Capstone/blob/master/app/includes/db.py)
+<br>
 [Cursor](https://github.com/byutopia/Capstone/blob/master/app/includes/Mysql.py)
