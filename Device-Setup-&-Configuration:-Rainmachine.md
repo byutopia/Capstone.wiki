@@ -12,6 +12,7 @@ RainMachine also allows for Programs, which are multiple zones set to run at a t
 Search for RainMachine through the appropriate device app store and download. Once downloaded, open the app and click the menu on the left hand side of the screen. There you will see three options, click Remove Access. Here is where you will add the account that you used set up the RainMachine device. This will link the device with the app. In the side menu, you will also see View all devices. This is where it will list all devices associated with the account that you added. 
 
 ### Displaying Statistics
-On the RainMachine Device
+On the RainMachine Device there is a display that can be utilized to see different RainMachine functions.
 
 ### Troubleshooting
+When the device has issues, the wrench icon on the device will be blinking. Click the wrench icon and any errors will show in red. After assessing what the error is, follow the directions to fix it.
