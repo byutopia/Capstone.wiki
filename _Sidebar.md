@@ -6,5 +6,5 @@
   * [Purpleair](https://github.com/byutopia/Capstone/wiki/Device-Setup-&-Configuration%3A-Purpleair)
   * [Wago](https://github.com/byutopia/Capstone/wiki/Device-Setup-&-Configuration%3A-Wago)
 * [Role-based Access](https://github.com/byutopia/Capstone/wiki/Role-based-Access)
-* [Model and Wiring](https://github.com/byutopia/Capstone/wiki/Model-Wiring)
+* [Model and Wiring](https://github.com/byutopia/Capstone/wiki/Model-and-Wiring)
 * [FAQ](https://github.com/byutopia/Capstone/wiki/FAQ)
