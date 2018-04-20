@@ -1,10 +1,11 @@
 ## Server Configuration
 
 ### Initial Setup
-
+Flask is a Python framework that allows for the creation and management of web content easily, and is very modular.
 ### Modularity Through Blueprint
-
-### Socket.io vs. Traditional Flask
+Our project uses Flask primarily because it allows us to make different parts of the web app independently, and will not crash if one of the pieces breaks. This is an advantage because one of the goals of our project is that it be easily extensible, allowing for the addition of more modules and/or devices with little pain.
+### Socket.io + Flask
+We integrated Socket.io into our project to allow for a more seamless user experience. Fortunately, there is a Python package for Socket.io in Flask, which made the addition easy. When a client loads one of the socket-enabled pages, they are connected to the server over a websocket, and the server can send updates and receive requests from the client without needing a reload of the web page.
 
 ## Database Configuration
 
